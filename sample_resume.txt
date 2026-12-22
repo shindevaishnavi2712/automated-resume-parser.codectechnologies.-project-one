@@ -1,0 +1,14 @@
+SAMPLE RESUME (for testing only)
+
+Aarav Patil
+Email: aarav.patil@example.com
+Phone: +91 98765 43210
+
+Education
+B.Tech Computer Science, Example Institute, 2024-2028
+
+Skills
+Python, SQL, Excel, Flask, HTML, CSS, Data Analysis
+
+Projects
+Student performance dashboard using Python and SQL.
